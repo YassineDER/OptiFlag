@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: optiflag
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  data:
+    redis:
+      url: ${REDIS_URL}
