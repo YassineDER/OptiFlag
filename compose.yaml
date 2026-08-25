@@ -1,4 +1,4 @@
-name: optiflag-dev
+name: '${PROJECT_NAME}'
 services:
   postgres:
     image: 'postgres:alpine'
@@ -18,7 +18,10 @@ services:
   redis:
     image: 'redis:alpine'
     ports:
-      - '6379'
+      - '6379:6379'
+    volumes:
+      - 'redis-data:/data'
 
 volumes:
   postgres-data:
+  redis-data:
