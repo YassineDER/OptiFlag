@@ -13,6 +13,7 @@ target/
 .settings
 .springBeans
 .sts4-cache
+.p12
 
 ### IntelliJ IDEA ###
 .idea
